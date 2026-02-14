@@ -1,0 +1,19 @@
+header {
+    padding-block: 46px;
+    .header-wrapper {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+    ul {
+        list-style-type: none;
+        padding-inline: 0;
+        margin-block: 0;
+        display: flex;
+        gap: 62px;
+        align-items: center;
+    }
+
+
+}

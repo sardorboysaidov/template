@@ -1,1 +1,7 @@
-
+@mixin {
+    ul {
+        list-style-type: none;
+        padding-inline: 0;
+        margin-block: 0;
+    }
+}
